@@ -1,4 +1,5 @@
 import './App.css'
+import Counter from './component/counter'
 import Input from "./component/input"
 function App() {
     const handleIcon = () =>{
@@ -7,12 +8,13 @@ function App() {
 
   return (
     <>
-      <h1>Hello World</h1>
-      <Input type="text" eyeIcon={false}/>
-      <Input type="password" eyeIcon={true} userFunction={handleIcon}/>
-      <Input type="email" eyeIcon={false}/>
-      <Input type="number" eyeIcon={false}/>
+      <h1>Tasbeeh counter</h1>
 
+      <Counter />
+      <Input type="text" eyeIcon={false} placeholder='Enter your name' alt=''/>
+      <Input type="number" eyeIcon={false} placeholder='Enter your number'/>
+      <Input type="password" eyeIcon={true} userFunction={handleIcon} placeholder='Enter your password'/>
+      <Input type="email" eyeIcon={false} placeholder='Enter your email'/>
     </>
   )
 }
